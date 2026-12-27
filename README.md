@@ -122,3 +122,17 @@ VERSION: v0.79 by Zulali 12/12/2026
 ### 📝 Changelog
 
 - v0.79 (12/12/2026): Initial baseline release.
+
+---
+
+## 🖥️ Screenshots
+
+![](./BitLocker%20Rightmenu%20Lock%20v0.79%20%5BInstaller%5D.png)
+
+> **1. Lock Installer (`Installer.cmd`):** Configures the UAC-free BitLocker right-click option, confirms `Feature installed successfully.`, and notes how to right-click an unlocked `D:`, `E:`, or `F:` drive to select `"Lock Drive"`.
+
+<br>
+
+![](./BitLocker%20Rightmenu%20Lock%20v0.79%20%5BUninstaller%5D.png)
+
+> **2. Lock Uninstaller (`Uninstaller.cmd`):** Removes the UAC-free BitLocker context menu option, confirms `Feature uninstalled successfully.`, and prompts a PC restart to complete uninstallation.
