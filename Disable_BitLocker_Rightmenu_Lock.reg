@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; ===================================================================
+;                   _____ _____ __    _____ __    __
+;                  |__   |  |  |  |  |  _  |  |  |  |
+;                  |   __|  |  |  |__|     |  |__|  |
+;                  |_____|_____|_____|__|__|_____|__|
+;
+; PROJECT: BitLocker Rightmenu Lock
+; VERSION: v0.79 by Zulali 12/12/2026
+; ===================================================================
+
+[-HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_D]
+[-HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_E]
+[-HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_F]

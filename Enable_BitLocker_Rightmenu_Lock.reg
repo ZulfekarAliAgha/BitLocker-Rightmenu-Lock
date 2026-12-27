@@ -1,0 +1,38 @@
+Windows Registry Editor Version 5.00
+
+; ===================================================================
+;                   _____ _____ __    _____ __    __
+;                  |__   |  |  |  |  |  _  |  |  |  |
+;                  |   __|  |  |  |__|     |  |__|  |
+;                  |_____|_____|_____|__|__|_____|__|
+;
+; PROJECT: BitLocker Rightmenu Lock
+; VERSION: v0.79 by Zulali 12/12/2026
+; ===================================================================
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_D]
+@="Lock Drive"
+"AppliesTo"="System.ItemPathDisplay:~<\"D:\\\" AND (System.Volume.BitLockerProtection:=1 OR System.Volume.BitLockerProtection:=3 OR System.Volume.BitLockerProtection:=5)"
+"Icon"="fvecpl.dll,-1"
+"Position"="Top"
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_D\command]
+@="\"C:\\Windows\\SilentLock.exe\" trigger BitLockerLock_D"
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_E]
+@="Lock Drive"
+"AppliesTo"="System.ItemPathDisplay:~<\"E:\\\" AND (System.Volume.BitLockerProtection:=1 OR System.Volume.BitLockerProtection:=3 OR System.Volume.BitLockerProtection:=5)"
+"Icon"="fvecpl.dll,-1"
+"Position"="Top"
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_E\command]
+@="\"C:\\Windows\\SilentLock.exe\" trigger BitLockerLock_E"
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_F]
+@="Lock Drive"
+"AppliesTo"="System.ItemPathDisplay:~<\"F:\\\" AND (System.Volume.BitLockerProtection:=1 OR System.Volume.BitLockerProtection:=3 OR System.Volume.BitLockerProtection:=5)"
+"Icon"="fvecpl.dll,-1"
+"Position"="Top"
+
+[HKEY_CLASSES_ROOT\Drive\shell\LockBitLocker_F\command]
+@="\"C:\\Windows\\SilentLock.exe\" trigger BitLockerLock_F"
